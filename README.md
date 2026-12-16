@@ -44,6 +44,10 @@ scanning receipts and building expense reports as PDFs. Installs to a phone or d
 app, works offline, and keeps every receipt on the device — no accounts, no server.
 [Live demo](https://jwtc2000.github.io/Receipts-Express/)
 
+**[qemu-vnc-pointer-audio](https://github.com/Jwtc2000/qemu-vnc-pointer-audio)** — two fixes for
+old guests (Windows 95, 3.1, DOS) running in QEMU over VNC: pointer drift and a misaligned
+cursor, and missing sound.
+
 ## Background
 Ran the production side of a public access station and about half its IT. Trained 15+ community
 members and volunteers on camera, audio, and studio equipment — beginners through people who
