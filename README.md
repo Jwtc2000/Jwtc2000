@@ -1,9 +1,7 @@
-<img src="assets/header.svg" width="100%" alt="Jordan W.T. Campbell, IT Support Specialist">
-
-<a href="https://www.credly.com/badges/0a5f2c6a-318c-4e13-9175-d55652e7a493/public_url"><img align="right" width="200" src="https://images.credly.com/images/f6d62c5d-1e1d-4de6-92ee-8dc8c80b1c7b/linkedin_thumb_blob" alt="CompTIA A+ certified: verify on Credly"></a>
+<img src="assets/header.svg" width="100%" alt="Jordan W.T. Campbell, IT Critical Systems Support, CompTIA A+ certified">
 
 **Service desk, desktop support & live event technology**\
-Seattle, WA · [linkedin.com/in/jwtc2k](https://linkedin.com/in/jwtc2k)
+Seattle, WA · [linkedin.com/in/jwtc2k](https://linkedin.com/in/jwtc2k) · [CompTIA A+ on Credly](https://www.credly.com/badges/0a5f2c6a-318c-4e13-9175-d55652e7a493/public_url)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jwtc2000/Jwtc2000/main/assets/icons/briefcase-dark.svg"><img src="https://raw.githubusercontent.com/Jwtc2000/Jwtc2000/main/assets/icons/briefcase-light.svg" width="22" align="absmiddle" alt=""></picture> Experience
 
