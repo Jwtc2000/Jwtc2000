@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 150" width="880" height="150" role="img" aria-labelledby="t">
+  <title id="t">Jordan W.T. Campbell, IT Support Specialist</title>
+  <style>
+    text { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .acc  { transform-box: fill-box; transform-origin: center; animation: grow .4s ease-out both; }
+    .bar  { transform-box: fill-box; transform-origin: left center; animation: wipe .6s cubic-bezier(.2, .8, .2, 1) both; }
+    .txt  { animation: rise .5s ease-out both; }
+    .dot  { animation: tally 1s ease-in-out 3.3s 3 both; }
+    /* Initials J, W, T, C flash one at a time in broadcast color-bar order (yellow, cyan, green,
+       magenta). Each returns to white before the next one lights, so all end white. */
+    .ini  { stroke-width: 0; stroke-opacity: .45; }
+    .i1   { animation: litJ .55s ease-in-out 1.0s both; }
+    .i2   { animation: litW .55s ease-in-out 1.55s both; }
+    .i3   { animation: litT .55s ease-in-out 2.1s both; }
+    .i4   { animation: litC .55s ease-in-out 2.65s both; }
+    @keyframes litJ { 0%, 100% { fill: #f0f6fc; stroke: #ffd60a; stroke-width: 0; } 30% { fill: #ffd60a; stroke-width: 5; } 60% { fill: #ffd60a; stroke-width: 0; } }
+    @keyframes litW { 0%, 100% { fill: #f0f6fc; stroke: #22d3ee; stroke-width: 0; } 30% { fill: #22d3ee; stroke-width: 5; } 60% { fill: #22d3ee; stroke-width: 0; } }
+    @keyframes litT { 0%, 100% { fill: #f0f6fc; stroke: #4ade80; stroke-width: 0; } 30% { fill: #4ade80; stroke-width: 5; } 60% { fill: #4ade80; stroke-width: 0; } }
+    @keyframes litC { 0%, 100% { fill: #f0f6fc; stroke: #e879f9; stroke-width: 0; } 30% { fill: #e879f9; stroke-width: 5; } 60% { fill: #e879f9; stroke-width: 0; } }
+    @keyframes grow  { from { transform: scaleY(0); } }
+    @keyframes wipe  { from { transform: scaleX(0); } }
+    @keyframes rise  { from { opacity: 0; transform: translateX(-12px); } }
+    @keyframes tally { 50% { opacity: .2; } }    /* No motion for people who ask for none: everything simply shows in its final state. */
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <!-- accent block -->
+  <rect class="acc" x="0" y="20" width="10" height="110" fill="#2f81f7"/>
+
+  <!-- name bar -->
+  <rect class="bar" x="18" y="20" width="560" height="70" fill="#161b22" style="animation-delay:.2s"/>
+  <text class="txt" x="42" y="68" font-size="40" font-weight="700" fill="#f0f6fc" style="animation-delay:.7s"><tspan class="ini i1">J</tspan>ordan <tspan class="ini i2">W</tspan>.<tspan class="ini i3">T</tspan>. <tspan class="ini i4">C</tspan>ampbell</text>
+
+  <!-- tally light -->
+  <g class="txt" style="animation-delay:1.1s">
+    <circle class="dot" cx="548" cy="55" r="7" fill="#f85149"/>
+  </g>
+
+  <!-- title strip -->
+  <rect class="bar" x="18" y="90" width="330" height="40" fill="#2f81f7" style="animation-delay:.5s"/>
+  <text class="txt" x="42" y="117" font-size="17" font-weight="700" letter-spacing="2.5" fill="#ffffff" style="animation-delay:.95s">IT SUPPORT SPECIALIST</text>
+</svg>
