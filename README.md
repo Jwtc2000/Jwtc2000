@@ -9,7 +9,7 @@ Seattle, WA · [linkedin.com/in/jwtc2k](https://linkedin.com/in/jwtc2k) · [Comp
 Tier 1 first point of contact for FedEx employees and contracted Service Providers across the
 Northwest Region, in person and by phone, email, and Teams chat. Resolve Windows 11 PC issues
 hands-on, troubleshoot FedEx Routing Systems (web, Java, and AS400 applications), and support
-FORGE delivery scanners. Issues I can't resolve directly become ServiceNow tickets with
+the handheld delivery scanners couriers carry. Issues I can't resolve directly become ServiceNow tickets with
 reproduction steps and diagnostics, escalated to the right Tier 2 or partner team. Troubleshot
 routing systems on site at six FedEx Network 2.0 launches (CA, AZ ×2, TX, TN, OH). Subject
 matter expert for the Columbia River District; onboarded and trained Wave 2 and Wave 3
@@ -44,7 +44,7 @@ District's Director of Educational Technology on district commencement livestrea
 <kbd>Windows 11 / 10 (back to XP)</kbd> <kbd>macOS</kbd> <kbd>Microsoft 365</kbd> <kbd>SharePoint</kbd> <kbd>ServiceNow</kbd>
 <kbd>TeamViewer</kbd> <kbd>AnyDesk</kbd> <kbd>Workstation builds & deployment</kbd> <kbd>PC & Mac repair</kbd>
 <kbd>Drive cloning</kbd> <kbd>Lifecycle replacement</kbd> <kbd>Printer setup & fixes</kbd> <kbd>Displays & peripherals</kbd>
-<kbd>FORGE delivery scanners</kbd> <kbd>Zebra & Honeywell scanner inventory</kbd>
+<kbd>Zebra & Honeywell scanner inventory</kbd>
 
 **Networking**\
 <kbd>IP, DHCP & DNS troubleshooting</kbd> <kbd>Cabling & link lights</kbd> <kbd>Router & Wi-Fi setup</kbd>
