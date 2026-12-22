@@ -63,17 +63,18 @@ District's Director of Educational Technology on district commencement livestrea
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jwtc2000/Jwtc2000/main/assets/icons/code-dark.svg"><img src="https://raw.githubusercontent.com/Jwtc2000/Jwtc2000/main/assets/icons/code-light.svg" width="22" align="absmiddle" alt=""></picture> Projects
 
-<a href="https://jwtc2000.github.io/Receipts-Express/"><img align="right" width="140" src="assets/receipts-report-phone.svg" alt="Receipts Express: an expense report's timeline"></a>
-<a href="https://jwtc2000.github.io/Receipts-Express/"><img align="right" width="140" src="assets/receipts-scan-phone.svg" alt="Receipts Express: details read from a scanned receipt"></a>
+**[Fareleaf](https://fareleaf.com)** · *formerly Receipts Express*\
+Trip receipts in. A finished expense report out. Photograph a receipt and Fareleaf reads the
+merchant, date, and amount, files it under the right day of the trip, tracks the daily meal
+allowance, and exports one PDF with every receipt attached. It installs to a phone or desktop
+like an app, works offline, and keeps receipts on the device, with no account needed.\
+[<kbd>Open Fareleaf ↗</kbd>](https://fareleaf.com) [<kbd>View the code ↗</kbd>](https://github.com/Jwtc2000/Receipts-Express)
 
-**[Receipts Express](https://github.com/Jwtc2000/Receipts-Express)**\
-Scan receipts and build expense reports as PDFs in the browser. Installs to a phone or desktop
-like an app, works offline, and keeps every receipt on the device: no accounts, no server.\
-[<kbd>Live demo ↗</kbd>](https://jwtc2000.github.io/Receipts-Express/)
+<a href="https://fareleaf.com"><img src="assets/fareleaf-banner.png" width="100%" alt="Fareleaf: a scanned coffee receipt with its details filled in, a Chicago trip report sorted by day, and the finished expense report PDF"></a>
 
 **[qemu-vnc-pointer-audio](https://github.com/Jwtc2000/qemu-vnc-pointer-audio)**\
 Fixes pointer drift, a misaligned cursor, and missing sound for Windows 95, 3.1, and DOS guests
-running in QEMU over VNC.<br clear="right">
+running in QEMU over VNC.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jwtc2000/Jwtc2000/main/assets/icons/award-dark.svg"><img src="https://raw.githubusercontent.com/Jwtc2000/Jwtc2000/main/assets/icons/award-light.svg" width="22" align="absmiddle" alt=""></picture> Recognition
 
