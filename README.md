@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Jordan W.T. Campbell, IT support and AI automation, CompTIA A+ certified">
+<img src="assets/header.svg" width="100%" alt="Jordan W.T. Campbell, IT critical systems and AI automation, CompTIA A+ certified">
 
 **I turn everyday problems into working software by directing AI coding agents.**\
 Seattle, WA · [linkedin.com/in/jwtc2k](https://linkedin.com/in/jwtc2k) · [CompTIA A+ on Credly](https://www.credly.com/badges/0a5f2c6a-318c-4e13-9175-d55652e7a493/public_url)

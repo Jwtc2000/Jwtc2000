@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 880 160" width="880" height="160" role="img" aria-labelledby="t" xmlns:c2pa="http://c2pa.org/manifest">
-  <title id="t">Jordan W.T. Campbell, IT support and AI automation, CompTIA A+ certified</title>
+  <title id="t">Jordan W.T. Campbell, IT critical systems and AI automation, CompTIA A+ certified</title>
   <style>
     text { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
     .acc  { transform-box: fill-box; transform-origin: center; animation: grow .4s ease-out both; }
@@ -142,8 +142,8 @@
   </g>
 
   <!-- title strip -->
-  <rect class="bar" x="18" y="90" width="400" height="40" fill="#2f81f7" style="animation-delay:.5s"/>
-  <text class="txt" x="42" y="117" font-size="17" font-weight="700" letter-spacing="2.5" fill="#ffffff" style="animation-delay:.95s">IT SUPPORT + AI AUTOMATION</text>
+  <rect class="bar" x="18" y="90" width="500" height="40" fill="#2f81f7" style="animation-delay:.5s"/>
+  <text class="txt" x="42" y="117" font-size="17" font-weight="700" letter-spacing="2.5" fill="#ffffff" style="animation-delay:.95s">IT CRITICAL SYSTEMS + AI AUTOMATION</text>
 
   <!-- CompTIA A+ badge (Credly), hanging from the branch on a twine cord and a small ring -->
   <g class="wind"><g class="hang">
